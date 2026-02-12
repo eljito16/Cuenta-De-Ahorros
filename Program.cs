@@ -36,7 +36,7 @@ class Program
             }
             else if (option == "4")
             {
-                Console.WriteLine("Hasta la vista baby");
+                Console.WriteLine("Goodbye 👋");
                 break;
             }
             else
